@@ -1,27 +1,28 @@
-Fiz o README do perfil (o `README.md`, que aparece no topo da sua página) e três opções de bio curta.
+<h1 align="center">Olá, eu sou o Lucas 👋</h1> <p align="center"> <b>Engenharia de Computação @ IBMEC-BH · Co-fundador e responsável técnico da TECCAR</b><br> Onde o barramento CAN encontra o código: diagnóstico automotivo, sistemas embarcados e software para oficina. </p> <p align="center"> <img src="https://img.shields.io/badge/Belo%20Horizonte-MG-0b7285?style=flat-square" /> <img src="https://img.shields.io/badge/Automotive-CAN%20%7C%20LIN%20%7C%20OBD--II-c92a2a?style=flat-square" /> <img src="https://img.shields.io/badge/Embedded-ESP32%20%7C%20Arduino-364fc7?style=flat-square" /> </p>
+🔧 Sobre mim
+🎓 Estudante de Engenharia de Computação no IBMEC-BH
+🚗 Sócio da TECCAR, oficina mecânica em BH — diagnóstico de carros premium, híbridos e elétricos (BMW, Volvo, Mercedes, Jaguar, Lexus, BYD…)
+🔌 Trabalho entre hardware, software e protocolos ao mesmo tempo: scanner na mão, osciloscópio do lado e IDE aberta
+🧠 Interesse em engenharia reversa de módulos automotivos, telemetria veicular e automação de processos de negócio
+🐧 Usuário de Linux (CachyOS) no desktop
+🛠️ Projetos em que trabalho
+Projeto	O que faz	Stack
+Telemetria veicular DIY	Lê dados OBD-II/CAN do carro e publica em tempo real via GPRS/MQTT	Arduino Mega · MCP2515 · SIM800L · MQTT
+Emulador de mestre LIN	Retrofit da luz de teto do Golf MK8 em outro modelo VW, mantendo o touch capacitivo	ESP32 · LIN bus · C++
+Automação de orçamentos	Userscript que lança peças de fornecedor automaticamente no sistema de gestão da oficina	JavaScript · Tampermonkey
+Sistema de comissões	Controle de comissões e recibos dos mecânicos da oficina	Google Sheets · Apps Script
+Kanban de pedidos de peças	Quadro próprio para acompanhar compras de peças da oficina	Web · JavaScript
+Mods de multimídia	Engenharia reversa de centrais Android automotivas (apps, skins de painel, telnet/ADB)	Android · Linux · Shell
+💻 Tecnologias
 
-## Bio curta (campo "Bio", máx. 160 caracteres)
+Linguagens: C · C++ · Python · JavaScript · Google Apps Script
+Embarcados: ESP32 · Arduino · MCP2515 (CAN) · LIN · SIM800L · NE555
+Automotivo: OBD-II · UDS · CAN/LIN · Launch X431 · diagnóstico HV (híbridos/EV)
+Ferramentas: VS Code · Arduino IDE · Android Studio · Google Colab · Cisco Packet Tracer · Git
+Sistemas: Linux (CachyOS) · Windows · PowerShell
 
-1. **Técnica:**
-   `Eng. de Computação @ IBMEC-BH | Sócio da TECCAR | Diagnóstico automotivo, CAN/LIN, ESP32 e automação para oficina`
-
-2. **Mais direta:**
-   `Mecânica + código. Sistemas embarcados, redes veiculares e engenharia reversa de módulos automotivos. BH 🇧🇷`
-
-3. **Com tom de oficina:**
-   `Se tem barramento, dá pra ler. Eng. de Computação e responsável técnico da TECCAR — embarcados, CAN/LIN e telemetria veicular.`
-
-**Outros campos:**
-- **Company:** `TECCAR`
-- **Location:** `Belo Horizonte, MG`
-
-## README do perfil
-- Para ele aparecer na sua página, crie um repositório **público** com o mesmo nome do seu usuário (ex.: `lucastergilene/lucastergilene`) e coloque o arquivo nele.
-- O que tem nele:
-  - Uma tabela com seus projetos: telemetria do Nivus, emulador de LIN com ESP32, userscript do Ultracar, sistema de comissões, kanban de peças e os mods de multimídia.
-  - As tecnologias que você usa.
-  - Uma seção de contato.
-- **Antes de publicar:** os links de contato estão com `SEU_USUARIO` no lugar do seu usuário real. Troque pelos seus ou apague a seção.
-- **Ajuste se não quiser expor:** deixei de fora placas e dados de clientes, mas o README cita as marcas que vocês atendem e o nome da TECCAR.
-
-Se quiser, faço uma versão em inglês, que ajuda caso você use o GitHub como portfólio para estágio.
+📫 Contato
+<!-- Troque pelos seus links -->
+📸 Instagram da oficina: @teccar
+💼 LinkedIn: Lucas Tergilene Furtado
+<p align="center"><i>"Se tem um barramento, dá pra ler. Se dá pra ler, dá pra automatizar."</i></p>
